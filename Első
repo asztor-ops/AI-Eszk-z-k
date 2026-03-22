@@ -1,0 +1,7 @@
+echo "# AI-Eszk-zk" >> README.md 
+git init 
+git add README.md 
+git commit -m "first commit" 
+git branch -M main 
+git remote add origin https://github.com/asztor-ops/AI-Eszk-zk.git
+ git push -u origin main
